@@ -119,4 +119,3 @@ See the [full derivation and validation notes in Portuguese](Teoria_J_DFPT.md) a
 ## License
 
 The modified sources derive from Quantum ESPRESSO 7.5 and retain the original copyright notices. See [LICENSE](LICENSE) for the GNU General Public License, version 2.
-

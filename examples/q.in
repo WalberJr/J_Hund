@@ -1,0 +1,5 @@
+&INPUTHP
+ prefix='si', outdir='./tmp', nq1=2, nq2=2, nq3=2,
+ hund_j=.true.,
+ conv_thr_chi=1.d-7, iverbosity=2
+/

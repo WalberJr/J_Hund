@@ -1,0 +1,21 @@
+&CONTROL
+ calculation='scf', prefix='fd', outdir='./tmp', pseudo_dir='./'
+/
+&SYSTEM
+ ibrav=2, celldm(1)=10.26, nat=2, ntyp=2, Hubbard_beta(1)=0.01,
+ ecutwfc=20, nspin=2, tot_magnetization=0, occupations='fixed'
+/
+&ELECTRONS
+ conv_thr=1.d-11, mixing_beta=0.4
+/
+ATOMIC_SPECIES
+Si1 28.085 Si.pz-vbc.UPF
+Si2 28.085 Si.pz-vbc.UPF
+ATOMIC_POSITIONS crystal
+Si1 0 0 0
+Si2 0.25 0.25 0.25
+K_POINTS automatic
+2 2 2 0 0 0
+HUBBARD (ortho-atomic)
+U Si1-3p 1.d-6
+U Si2-3p 1.d-6

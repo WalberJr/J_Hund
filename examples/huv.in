@@ -1,0 +1,4 @@
+&INPUTHP
+ prefix='uv', outdir='./tmp', nq1=1, nq2=1, nq3=1,
+ conv_thr_chi=1.d-7, iverbosity=2, num_neigh=1, lmin=1
+/
